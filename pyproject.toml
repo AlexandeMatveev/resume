@@ -1,0 +1,18 @@
+[project]
+name = "python-intermediate-46853a1b4e703916708bda6374659a2e4498669d"
+version = "0.1.0"
+description = "Study poetry usage"
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi (==0.115.6)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
